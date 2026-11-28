@@ -1,0 +1,6 @@
+{
+  "$schema": "https://lithomd.tech/schemas/manifest.schema.json",
+  "name": "Litho Default Document",
+  "version": "1.0.0",
+  "description": "Clean general-purpose article template with zero custom schema. Supports all standard Litho Tier-1 and Tier-2 Markdown features out of the box."
+}
